@@ -1,0 +1,373 @@
+{
+ "run_at": "2026-12-06T12:19:18.426Z",
+ "label": "automated",
+ "passed": 73,
+ "failed": 0,
+ "results": [
+  {
+   "name": "Sell page lists seeded listings for guests (20+ active across Sell and Donate)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Filters and sort write shareable URL state and survive reload",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Search finds the 14-inch student laptop",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Item detail shows price, seller, city and a sign-in prompt for guests",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Guest saving an item routes to sign-in",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Donate page shows free items",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Every listing card shows a real photo that loads (Sell and Donate)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Guest: top Create listing and hero buttons go to sign-in, then to the right form",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Wanted: Post a request opens the form, not Not found",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Unknown route shows a recoverable not-found page",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/sell fits 360px without horizontal scroll",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/donate fits 360px without horizontal scroll",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/recycle fits 360px without horizontal scroll",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/wanted fits 360px without horizontal scroll",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/help fits 360px without horizontal scroll",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/login fits 360px without horizontal scroll",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/sell fits 768px without horizontal scroll",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/donate fits 768px without horizontal scroll",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/recycle fits 768px without horizontal scroll",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/wanted fits 768px without horizontal scroll",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/help fits 768px without horizontal scroll",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/login fits 768px without horizontal scroll",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/sell fits 1280px without horizontal scroll",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/donate fits 1280px without horizontal scroll",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/recycle fits 1280px without horizontal scroll",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/wanted fits 1280px without horizontal scroll",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/help fits 1280px without horizontal scroll",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/login fits 1280px without horizontal scroll",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Skip link is the first tab stop and moves focus to main",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Every image has an alt attribute and every form control a name",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Login form is operable by keyboard alone",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Wrong password shows a field-level error without clearing the email",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Recycle lists the 5 real locations by name and type, with pins on a fallback map when tiles are unavailable",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Selecting a list row highlights the same pin and shows details (keyboard)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Selecting a pin with the keyboard selects the list row",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Item filter works and unsupported items show an honest empty state",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Emirate filter updates URL and list",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Walkthrough 1: seller signs in via demo account and sees My listings",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Walkthrough 2: buyer opens the laptop and sends an offer below asking price",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Walkthrough 3: seller sees unread badge, counters the offer",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Walkthrough 4: buyer accepts counteroffer (price locked) — polling shows it without reload",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Walkthrough 5: buyer opens the order, chooses a public meeting, pays with test checkout",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Walkthrough 6: buyer proposes a public meeting, seller accepts, both confirm, order completes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Walkthrough 7: buyer leaves a review which then appears on the seller profile",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Messages shows inbox, thread and context panes at 1280",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Messages is a one-pane inbox → thread flow at 360 with a Back control",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Mobile filter drawer opens, is operable and closes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Top Create listing shows a Sell / Give away choice",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Choosing Sell opens the sell form with Sell selected",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Choosing Give away opens the form with Donate selected",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Create a listing button on Sell opens the sell form",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Give away an item button on Donate opens the donate form",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Post a wanted request opens its form",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Prices use the Times-style number font",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Saving from the card turns the heart red and the item appears under Saved only",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Item page Save listing turns red, relabels to Saved, and Favourites first sort works",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Locker button sits between the message box and Send",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Locker flow: request, other user picks 1 of 3 lockers + a slot, requester accepts",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "No visible \"demo\" text on /sell",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "No visible \"demo\" text on /donate",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "No visible \"demo\" text on /recycle",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "No visible \"demo\" text on /wanted",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "No visible \"demo\" text on /help",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "No visible \"demo\" text on /login",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "No visible \"demo\" text on /register",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "No visible \"demo\" text on /messages when signed in",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "No visible \"demo\" text on /orders when signed in",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "No visible \"demo\" text on /saved when signed in",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Non-admin gets a clear access message at /admin",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Admin dashboard shows queues and tabs",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Admin can edit recycling item guidance and the change is audited",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Assistant asks guided questions and produces an editable draft without AI",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "No uncaught page errors or console errors",
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}

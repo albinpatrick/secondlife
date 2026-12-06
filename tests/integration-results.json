@@ -1,0 +1,7 @@
+{
+  "ran_at": "2026-12-06T12:17:14.764Z",
+  "total": 233,
+  "passed": 233,
+  "failed": [],
+  "note": "Automated test data on a throw-away demo database (data/secondlife-test-demo.db). Not human test results."
+}

@@ -1,0 +1,28 @@
+{
+  "name": "second-life",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Second Life: UAE marketplace and recycling guide for electronics (course demo)",
+  "type": "module",
+  "engines": { "node": ">=22.5" },
+  "scripts": {
+    "build": "tsc -p tsconfig.client.json",
+    "typecheck": "tsc -p tsconfig.server.json && tsc -p tsconfig.client.json --noEmit",
+    "db:migrate": "tsx src/server/migrate.ts",
+    "db:seed": "tsx src/server/seed.ts",
+    "db:reset": "tsx src/server/seed.ts --reset",
+    "start": "npm run build && tsx src/server/index.ts",
+    "dev": "tsx watch src/server/index.ts",
+    "test": "tsx tests/integration.ts",
+    "test:ui": "npm run build && tsx tests/ui.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0",
+    "playwright": "^1.48.0"
+  },
+  "optionalDependencies": {
+    "sharp": "^0.33.0"
+  }
+}
